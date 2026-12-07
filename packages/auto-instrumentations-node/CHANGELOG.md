@@ -1,6 +1,16 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.84.2](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/auto-instrumentations-node-v0.84.1...auto-instrumentations-node-v0.84.2) (2026-12-07)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @opentelemetry/instrumentation-oracledb bumped from ^0.51.1 to ^0.51.2
+    * @opentelemetry/resource-detector-gcp bumped from ^0.61.1 to ^0.61.2
+
 ## [0.84.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/auto-instrumentations-node-v0.84.0...auto-instrumentations-node-v0.84.1) (2026-12-03)
 
 
